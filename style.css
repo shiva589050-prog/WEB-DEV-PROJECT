@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main{
+    background-color: blue;
+}
+.game{
+    height: 500px;
+    width: 500px;
+    background-color: brown;
+    border: 5px;
+    border-radius: 5px;
+    border-radius: blue;
+    DISPLAY:FLEX;
+    justify-items: center;
+    align-items: center;
+     
+
+}
+#userNumber{
+    width: 200px;
+    height: 40px;
+    font-size: 18px;
+    padding: 5px;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+#submitBtn{
+    height:200px;
+    width: 100px;
+    background-color: rgb(255, 0, 43);
+    border-radius: 2px;
+    flex-wrap: wrap;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.reset{
+    height: 200px;
+    width: 100px;
+    background-color: blue;
+    border-radius: 2px;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.livescore{
+     background-color: yellow;
+     height: 300px;
+     width: 300px;
+     display: flex;
+     font-size: 100px;
+     row-gap: 3px;
+}
+.resultbox{
+     background-color: green;
+     height: 300px;
+     width: 300px;
+     font-size: 50px;
+     row-gap: 3px;
+}
+.livescore2{
+     background-color: yellow;
+     height: 300px;
+     width: 300px;
+     display: flex;
+     font-size: 100px;
+     row-gap: 3px;
+}
+}
